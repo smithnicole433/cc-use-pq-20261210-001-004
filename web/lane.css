@@ -1,0 +1,53 @@
+:root {
+  font: 16px/1.55 system-ui, sans-serif;
+  color: #2d3328;
+  background: #f3f1e9;
+  --ink: #355144;
+  --line: #b9c5b8;
+  --wash: #e6eee6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header {
+  padding: 1.35rem max(1rem, calc((100vw - 68rem) / 2));
+  background: #294639;
+  color: #fffdf2;
+}
+h1, h2, h3, p { margin: 0 0 .55rem; }
+h1, h2, h3 { line-height: 1.25; }
+main { max-width: 70rem; margin: 0 auto; padding: 1rem; }
+section { padding: 1rem; border: 1px solid var(--line); background: #fffefa; border-radius: .45rem; }
+#work { margin-top: .8rem; }
+#work:empty { display: none; }
+#paths, .line { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem; }
+#paths { margin-block: .9rem; }
+#status { margin-block: .45rem; }
+#status:empty { margin: 0; }
+#status[data-error=true] { color: #952b27; }
+#calendar { min-height: 7rem; margin-top: .65rem; }
+.calendar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .6rem; }
+.calendar-grid article { border: 1px solid var(--line); padding: .6rem; }
+.calendar-grid article p { margin: .16rem 0; }
+label { display: grid; gap: .18rem; }
+button, input, select {
+  font: inherit; color: inherit; background: #fff;
+  padding: .38rem .55rem; border: 1px solid var(--line); border-radius: .25rem;
+}
+button { cursor: pointer; color: var(--ink); border-color: var(--ink); }
+button:disabled { opacity: .55; cursor: wait; }
+button[aria-current=true], button[type=submit] { color: white; background: var(--ink); }
+:focus-visible { outline: 3px solid #ad542c; outline-offset: 2px; }
+.scroll { overflow: auto; margin-block: .7rem; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid var(--line); padding: .4rem .55rem; text-align: left; }
+th { background: var(--wash); }
+fieldset { border: 1px solid var(--line); border-radius: .25rem; min-width: 0; margin: .7rem 0; }
+form.job { margin-block: .7rem; }
+details { margin: .65rem 0; }
+summary { cursor: pointer; }
+[data-blocked=true] { border-left: .32rem solid #a34225; padding-left: .5rem; }
+@media (max-width: 46rem) {
+  main, section { padding: .65rem; }
+  .calendar-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  th, td { padding-inline: .35rem; }
+}

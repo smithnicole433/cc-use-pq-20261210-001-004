@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>巷里研学联程</title>
+  <link href="/lane.css" rel="stylesheet">
+  <script type="module" src="/ENTRY"></script>
+</head>
+<body>
+  <header><h1>巷里研学联程</h1><p>工坊日程 · 联程预约 · 到访登记</p></header>
+  <main>
+    <section aria-labelledby="catalog-title">
+      <h2 id="catalog-title">当日工坊</h2>
+      <form id="selection" class="line">
+        <label>研学日<select name="day"></select></label>
+        <label>工坊<select name="site"></select></label>
+        <button type="submit">查场次</button>
+      </form>
+      <p id="status" role="status"></p>
+      <div id="calendar" aria-busy="true"></div>
+    </section>
+    <nav id="paths" aria-label="联程工作区">
+      <button type="button" data-tab="plan">编排行程</button>
+      <button type="button" data-tab="desk">团组预约</button>
+      <button type="button" data-tab="host">场务办理</button>
+      <button type="button" data-tab="audit">交接台账</button>
+      <button type="button" data-tab="street">接驳一览</button>
+    </nav>
+    <section id="work" aria-live="polite"></section>
+  </main>
+</body>
+</html>
