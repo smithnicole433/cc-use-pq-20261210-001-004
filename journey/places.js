@@ -16,7 +16,14 @@ export function availability(state, day) {
   const used = occupied(state);
   return onDay(day).map(item => {
     const booked = used.get(item.id) ?? 0;
-    return { ...item, booked, free: item.capacity - booked, closure: state.closures[item.id] ?? null };
+    const delay = state.delays?.[item.id] ?? null;
+    return {
+      ...item, booked, free: item.capacity - booked,
+      closure: state.closures[item.id] ?? null,
+      delay: delay ? {
+        slot: delay.slot, actualStart: delay.actualStart, actualEnd: delay.actualEnd, version: delay.version,
+      } : null,
+    };
   });
 }
 

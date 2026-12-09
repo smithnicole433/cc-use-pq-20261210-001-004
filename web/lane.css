@@ -46,6 +46,26 @@ form.job { margin-block: .7rem; }
 details { margin: .65rem 0; }
 summary { cursor: pointer; }
 [data-blocked=true] { border-left: .32rem solid #a34225; padding-left: .5rem; }
+.legend { background: var(--wash); border: 1px solid var(--line); padding: .55rem .7rem; border-radius: .3rem; font-size: .92rem; }
+.relay-section { margin-block: .9rem; }
+.relay-card { border: 1px solid var(--line); border-left-width: .32rem; border-radius: .4rem; padding: .65rem .75rem; margin-block: .65rem; background: #fff; }
+.relay-card[data-verdict=original] { border-left-color: #3f7a52; }
+.relay-card[data-verdict=adjust] { border-left-color: #a34225; }
+.relay-card h4 { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; font-size: 1rem; }
+.verdict-ok { color: #2c6239; font-weight: 600; }
+.verdict-bad { color: #952b27; font-weight: 600; }
+.grant-line { color: #7a4a12; background: #f7ecd8; border: 1px solid #d9b98a; padding: .4rem .55rem; border-radius: .3rem; }
+.pending-seat { color: #7a5a10; white-space: nowrap; }
+.adjust-panel { border: 1px solid var(--ink); border-radius: .45rem; padding: .7rem .8rem; margin-block: .8rem; background: #fbfaf3; }
+.commit-banner { border-left: .32rem solid var(--ink); background: var(--wash); padding: .5rem .65rem; font-weight: 600; }
+.adjust-panel .line { margin-block: .5rem; }
+code[data-backup] { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .88em; }
+.scroll[aria-label^="替补核对"] table,
+.scroll[aria-label="替补衔接明细"] table { min-width: 33rem; }
+.adjust-panel .line > label { flex: 1 1 100%; min-width: 0; }
+.adjust-panel select { width: 100%; max-width: 100%; }
+.relay-card, .adjust-panel, .relay-section, #work, main { min-width: 0; }
+.relay-card input[type=time] { max-width: 100%; }
 @media (max-width: 46rem) {
   main, section { padding: .65rem; }
   .calendar-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }

@@ -1,4 +1,4 @@
-import { session } from './schedule.js';
+import { session, workshops } from './schedule.js';
 import { code, need, number } from './values.js';
 
 export function checkOrderShape(order) {
@@ -20,6 +20,13 @@ export function checkOrderShape(order) {
     need(assigned.has(id) && item && typeof item.at === 'string','order-shape','到访场次归属错误',500);
     number(item.people,1,order.visit.party,'到访人数');
     number(item.minute,0,1439,'到访时点');
+  }
+  for(const [slotId,grant] of Object.entries(order.grants ?? {})) {
+    need(assigned.has(slotId),'order-shape','额外接待归属场次错误',500);
+    need(grant && typeof grant.status === 'string','grant-shape','额外接待状态损坏',500);
+    number(grant.start,0,1439,'额外接待开始');
+    number(grant.end,grant.start + 1,1440,'额外接待结束');
+    number(grant.version,1,order.version,'额外接待版本');
   }
   for (const slot of order.slots) {
     const approved = session(slot.id);
@@ -50,6 +57,16 @@ export function validateState(state) {
     session(slot);
     need(typeof closure.closed === 'boolean', 'closure-shape', '场务状态损坏', 500);
     number(closure.version, 1, 100000, '场务版本');
+  }
+  for (const [slot, delay] of Object.entries(state.delays ?? {})) {
+    const approved = session(slot);
+    need(delay && typeof delay.actualStart === 'number' && typeof delay.actualEnd === 'number',
+      'delay-shape', '复场承诺结构损坏', 500);
+    number(delay.actualStart, 0, 1439, '实际开课时间');
+    number(delay.actualEnd, delay.actualStart + 1, 1440, '实际结束时间');
+    need(delay.actualEnd === delay.actualStart + workshops[approved.site].duration,
+      'delay-shape', '延时复场须按完整活动时长', 500);
+    number(delay.version, 1, 100000, '复场版本');
   }
   return true;
 }

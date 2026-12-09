@@ -1,0 +1,471 @@
+{
+  "mode": "full",
+  "mobile": false,
+  "browser": "141.0.7390.37",
+  "initial": {
+    "scripts": {
+      "count": 1,
+      "body": 36113,
+      "transfer": 36413,
+      "items": [
+        {
+          "path": "/module/shell-67169430.js",
+          "query": "",
+          "body": 36113,
+          "transfer": 36413,
+          "start": 9.600000008940697,
+          "end": 18.600000008940697
+        }
+      ]
+    },
+    "service": {
+      "count": 2,
+      "body": 3418,
+      "transfer": 4018,
+      "items": [
+        {
+          "path": "/api/catalog",
+          "query": "",
+          "body": 747,
+          "transfer": 1047,
+          "start": 29.600000008940697,
+          "end": 37.900000005960464
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2671,
+          "transfer": 2971,
+          "start": 40.6000000089407,
+          "end": 43.80000001192093
+        }
+      ]
+    },
+    "marks": [
+      [
+        "calendar:visible",
+        52.6000000089407
+      ]
+    ],
+    "shift": 0.0014082662322816644
+  },
+  "ending": {
+    "scripts": {
+      "count": 1,
+      "body": 36113,
+      "transfer": 36413,
+      "items": [
+        {
+          "path": "/module/shell-67169430.js",
+          "query": "",
+          "body": 36113,
+          "transfer": 36413,
+          "start": 9.600000008940697,
+          "end": 18.600000008940697
+        }
+      ]
+    },
+    "service": {
+      "count": 35,
+      "body": 69171,
+      "transfer": 79671,
+      "items": [
+        {
+          "path": "/api/catalog",
+          "query": "",
+          "body": 747,
+          "transfer": 1047,
+          "start": 29.600000008940697,
+          "end": 37.900000005960464
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2671,
+          "transfer": 2971,
+          "start": 40.6000000089407,
+          "end": 43.80000001192093
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2671,
+          "transfer": 2971,
+          "start": 99.1000000089407,
+          "end": 101.70000000298023
+        },
+        {
+          "path": "/api/search",
+          "query": "",
+          "body": 2248,
+          "transfer": 2548,
+          "start": 165.1000000089407,
+          "end": 171.30000001192093
+        },
+        {
+          "path": "/api/book",
+          "query": "",
+          "body": 723,
+          "transfer": 1023,
+          "start": 251,
+          "end": 256.30000001192093
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2670,
+          "transfer": 2970,
+          "start": 263.40000000596046,
+          "end": 266.40000000596046
+        },
+        {
+          "path": "/api/orders",
+          "query": "?day=2026-12-15",
+          "body": 310,
+          "transfer": 610,
+          "start": 267.40000000596046,
+          "end": 269.5
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=SCHOOL-A",
+          "body": 727,
+          "transfer": 1027,
+          "start": 270.30000001192093,
+          "end": 272.5
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2323,
+          "transfer": 2623,
+          "start": 270.30000001192093,
+          "end": 273.20000000298023
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2670,
+          "transfer": 2970,
+          "start": 332.70000000298023,
+          "end": 335.40000000596046
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2323,
+          "transfer": 2623,
+          "start": 347.6000000089407,
+          "end": 350.1000000089407
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2670,
+          "transfer": 2970,
+          "start": 396.80000001192093,
+          "end": 399
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2323,
+          "transfer": 2623,
+          "start": 413.20000000298023,
+          "end": 415.1000000089407
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=SCHOOL-A",
+          "body": 727,
+          "transfer": 1027,
+          "start": 416.1000000089407,
+          "end": 418.1000000089407
+        },
+        {
+          "path": "/api/admit",
+          "query": "",
+          "body": 911,
+          "transfer": 1211,
+          "start": 463.5,
+          "end": 467.6000000089407
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2670,
+          "transfer": 2970,
+          "start": 479.80000001192093,
+          "end": 482.30000001192093
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2323,
+          "transfer": 2623,
+          "start": 483.30000001192093,
+          "end": 485.20000000298023
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=SCHOOL-A",
+          "body": 915,
+          "transfer": 1215,
+          "start": 486.1000000089407,
+          "end": 488.1000000089407
+        },
+        {
+          "path": "/api/venue",
+          "query": "",
+          "body": 151,
+          "transfer": 451,
+          "start": 530.9000000059605,
+          "end": 535
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2759,
+          "transfer": 3059,
+          "start": 545.5,
+          "end": 547.8000000119209
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2321,
+          "transfer": 2621,
+          "start": 548.8000000119209,
+          "end": 550.6000000089407
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=SCHOOL-A",
+          "body": 967,
+          "transfer": 1267,
+          "start": 551.6000000089407,
+          "end": 553.3000000119209
+        },
+        {
+          "path": "/api/venue",
+          "query": "",
+          "body": 152,
+          "transfer": 452,
+          "start": 597.3000000119209,
+          "end": 601.2000000029802
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2760,
+          "transfer": 3060,
+          "start": 613.4000000059605,
+          "end": 615.7000000029802
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2323,
+          "transfer": 2623,
+          "start": 616.7000000029802,
+          "end": 618.3000000119209
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=SCHOOL-A",
+          "body": 915,
+          "transfer": 1215,
+          "start": 619.3000000119209,
+          "end": 620.7000000029802
+        },
+        {
+          "path": "/api/admit",
+          "query": "",
+          "body": 1100,
+          "transfer": 1400,
+          "start": 664.6000000089407,
+          "end": 668.3000000119209
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2760,
+          "transfer": 3060,
+          "start": 680.5,
+          "end": 682.6000000089407
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2319,
+          "transfer": 2619,
+          "start": 683.6000000089407,
+          "end": 685.6000000089407
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=SCHOOL-A",
+          "body": 1100,
+          "transfer": 1400,
+          "start": 686.7000000029802,
+          "end": 688.2000000029802
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2760,
+          "transfer": 3060,
+          "start": 730.2000000029802,
+          "end": 732.8000000119209
+        },
+        {
+          "path": "/api/daily",
+          "query": "?day=2026-12-15",
+          "body": 2896,
+          "transfer": 3196,
+          "start": 748.2000000029802,
+          "end": 751.1000000089407
+        },
+        {
+          "path": "/api/occupancy",
+          "query": "?day=2026-12-15",
+          "body": 2107,
+          "transfer": 2407,
+          "start": 748.4000000059605,
+          "end": 752.1000000089407
+        },
+        {
+          "path": "/api/audit",
+          "query": "?day=2026-12-15&id=SCHOOL-A",
+          "body": 773,
+          "transfer": 1073,
+          "start": 781.1000000089407,
+          "end": 783.9000000059605
+        },
+        {
+          "path": "/api/range",
+          "query": "?day=2026-12-15&start=2026-12-15&end=2026-12-17",
+          "body": 8386,
+          "transfer": 8686,
+          "start": 847.2000000029802,
+          "end": 849.9000000059605
+        }
+      ]
+    },
+    "marks": [
+      [
+        "calendar:visible",
+        52.6000000089407
+      ],
+      [
+        "calendar:visible",
+        112.90000000596046
+      ],
+      [
+        "plan:visible",
+        113.90000000596046
+      ],
+      [
+        "calendar:visible",
+        267.20000000298023
+      ],
+      [
+        "desk:visible",
+        274.30000001192093
+      ],
+      [
+        "calendar:visible",
+        347.30000001192093
+      ],
+      [
+        "host:visible",
+        351.80000001192093
+      ],
+      [
+        "calendar:visible",
+        413.1000000089407
+      ],
+      [
+        "host:visible",
+        418.70000000298023
+      ],
+      [
+        "calendar:visible",
+        483.1000000089407
+      ],
+      [
+        "host:visible",
+        488.80000001192093
+      ],
+      [
+        "calendar:visible",
+        548.6000000089407
+      ],
+      [
+        "host:visible",
+        554
+      ],
+      [
+        "calendar:visible",
+        616.5
+      ],
+      [
+        "host:visible",
+        621.4000000059605
+      ],
+      [
+        "calendar:visible",
+        683.5
+      ],
+      [
+        "host:visible",
+        688.7000000029802
+      ],
+      [
+        "calendar:visible",
+        748
+      ],
+      [
+        "audit:visible",
+        753.6000000089407
+      ]
+    ],
+    "shift": 0.005300776520347508
+  },
+  "result": {
+    "slots": [
+      "竹影漆艺坊LAC-15-109:00–09:458 分钟未登记—",
+      "纸窗剪艺坊PAP-15-210:25–11:0510 分钟未登记—"
+    ],
+    "second": "PAP-15-2",
+    "reason": "工坊\t场次\t时段\t步行\t实际到访\t影响\n竹影漆艺坊\tLAC-15-1\t09:00–09:45\t8 分钟\t8 人 · 09:00\t—\n纸窗剪艺坊\tPAP-15-2\t10:25–11:05\t10 分钟\t未登记\t工坊器材暂停使用",
+    "completed": 3,
+    "range": 3
+  },
+  "execution": [
+    {
+      "path": "/module/shell-67169430.js",
+      "functions": 121,
+      "executed": 100
+    }
+  ],
+  "metrics": {
+    "LayoutDuration": 0.042975,
+    "ScriptDuration": 0.007067,
+    "TaskDuration": 0.227726,
+    "JSHeapUsedSize": 5052004
+  },
+  "manifest": {
+    "mode": "full",
+    "scripts": [
+      {
+        "id": "shell",
+        "path": "/module/shell-67169430.js",
+        "entry": true,
+        "dynamic": [],
+        "bytes": 36113,
+        "gzip": 11475
+      }
+    ]
+  }
+}

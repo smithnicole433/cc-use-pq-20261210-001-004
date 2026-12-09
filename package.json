@@ -4,6 +4,6 @@
   "type":"module",
   "private":true,
   "engines":{"node":"22.23.4"},
-  "scripts":{"start":"node server.js","build":"node release/bundle.js","test":"node --test tests/*.test.js","acceptance":"node release/journey.js"},
+  "scripts":{"start":"node server.js","build":"node release/bundle.js","test":"node --test tests/*.test.js","acceptance":"node release/journey.js","acceptance:relay":"node release/relay.js"},
   "dependencies":{"rollup":"3.29.5","playwright-core":"1.56.0"}
 }

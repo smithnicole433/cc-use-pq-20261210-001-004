@@ -61,7 +61,19 @@ export function admit(state,input,at) {
   need(order.slots.slice(0,order.slots.indexOf(slot)).every(item => order.attendance[item.id]),
     'prior-stop','须先登记上一站到访',409);
   const minute = number(input.minute,0,1439,'到访时点');
-  need(minute >= slot.start - 10 && minute < slot.end,'window','该时点不在签到窗口',409);
+  let windowStart = slot.start - 10;
+  let windowEnd = slot.end;
+  const delay = state.delays?.[slot.id] ?? null;
+  if (delay) {
+    windowStart = delay.actualStart - 10;
+    windowEnd = delay.actualEnd;
+  }
+  const grant = order.grants?.[slot.id] ?? null;
+  if (grant?.status === 'active') {
+    windowStart = grant.start - 10;
+    windowEnd = grant.end;
+  }
+  need(minute >= windowStart && minute < windowEnd,'window','该时点不在签到窗口',409);
   const people = number(input.people,1,order.visit.party,'到访人数');
   order.attendance[slot.id] = { minute, people, at };
   note(order,input.role,'admitted',at,{ slot:slot.id,people,minute });

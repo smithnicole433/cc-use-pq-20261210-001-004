@@ -3,10 +3,11 @@ import { mkdirSync } from 'node:fs';
 import { dirname,resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { book,admit,venue,cancel } from './orders.js';
+import { delayCommit,extraGrant,rebookOrder } from './adjust.js';
 import { validateState } from '../atlas/guard.js';
 import { code,need,object } from '../atlas/values.js';
 
-const handlers = { book,admit,venue,cancel };
+const handlers = { book,admit,venue,cancel,delay:delayCommit,extra:extraGrant,rebook:rebookOrder };
 const schema = `
   CREATE TABLE IF NOT EXISTS registry (
     key INTEGER PRIMARY KEY CHECK(key=1),

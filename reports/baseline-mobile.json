@@ -1,0 +1,245 @@
+{
+  "mode": "split",
+  "mobile": true,
+  "browser": "141.0.7390.37",
+  "initial": {
+    "scripts": {
+      "count": 1,
+      "body": 7954,
+      "transfer": 8254,
+      "items": [
+        {
+          "path": "/module/shell-d81b8c7f.js",
+          "query": "",
+          "body": 7954,
+          "transfer": 8254,
+          "start": 77.70000000298023,
+          "end": 193.40000000596046
+        }
+      ]
+    },
+    "service": {
+      "count": 2,
+      "body": 3418,
+      "transfer": 4018,
+      "items": [
+        {
+          "path": "/api/catalog",
+          "query": "",
+          "body": 747,
+          "transfer": 1047,
+          "start": 199.29999999701977,
+          "end": 262.09999999403954
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2671,
+          "transfer": 2971,
+          "start": 271.09999999403954,
+          "end": 345.40000000596046
+        }
+      ]
+    },
+    "marks": [
+      [
+        "calendar:visible",
+        355.59999999403954
+      ]
+    ],
+    "shift": 0.0641851149300978
+  },
+  "ending": {
+    "scripts": {
+      "count": 2,
+      "body": 10282,
+      "transfer": 10882,
+      "items": [
+        {
+          "path": "/module/shell-d81b8c7f.js",
+          "query": "",
+          "body": 7954,
+          "transfer": 8254,
+          "start": 77.70000000298023,
+          "end": 193.40000000596046
+        },
+        {
+          "path": "/module/street-5dbf19ef.js",
+          "query": "",
+          "body": 2328,
+          "transfer": 2628,
+          "start": 507.40000000596046,
+          "end": 594.5
+        }
+      ]
+    },
+    "service": {
+      "count": 7,
+      "body": 11444,
+      "transfer": 13544,
+      "items": [
+        {
+          "path": "/api/catalog",
+          "query": "",
+          "body": 747,
+          "transfer": 1047,
+          "start": 199.29999999701977,
+          "end": 262.09999999403954
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2671,
+          "transfer": 2971,
+          "start": 271.09999999403954,
+          "end": 345.40000000596046
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2671,
+          "transfer": 2971,
+          "start": 506.79999999701977,
+          "end": 586.7000000029802
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 2671,
+          "transfer": 2971,
+          "start": 599.0999999940395,
+          "end": 670.5999999940395
+        },
+        {
+          "path": "/api/inspect",
+          "query": "",
+          "body": 928,
+          "transfer": 1228,
+          "start": 769.7000000029802,
+          "end": 837.9000000059605
+        },
+        {
+          "path": "/api/inspect",
+          "query": "",
+          "body": 879,
+          "transfer": 1179,
+          "start": 934.9000000059605,
+          "end": 1007.5
+        },
+        {
+          "path": "/api/inspect",
+          "query": "",
+          "body": 877,
+          "transfer": 1177,
+          "start": 1068.7000000029802,
+          "end": 1138.2999999970198
+        }
+      ]
+    },
+    "marks": [
+      [
+        "calendar:visible",
+        355.59999999403954
+      ],
+      [
+        "calendar:visible",
+        597.9000000059605
+      ],
+      [
+        "street:visible",
+        679.5
+      ]
+    ],
+    "shift": 0.0641851149300978
+  },
+  "result": {
+    "failed": "PAP-15-1 · 步行接驳不足 35 分钟",
+    "good": "接驳与座位可以同时满足",
+    "slower": "场次\t离开\t到达\t步行\t最迟可用余量\t剩余名额\nLAC-15-1\t08:30\t08:42\t12 分钟\t18 分钟\t12\nPAP-15-2\t09:45\t10:00\t15 分钟\t25 分钟\t16"
+  },
+  "execution": [
+    {
+      "path": "/module/shell-d81b8c7f.js",
+      "functions": 47,
+      "executed": 37
+    },
+    {
+      "path": "/module/street-5dbf19ef.js",
+      "functions": 10,
+      "executed": 10
+    }
+  ],
+  "metrics": {
+    "LayoutDuration": 0.069027,
+    "ScriptDuration": 0.016673,
+    "TaskDuration": 0.406936,
+    "JSHeapUsedSize": 3514560
+  },
+  "manifest": {
+    "mode": "split",
+    "scripts": [
+      {
+        "id": "shell",
+        "path": "/module/shell-d81b8c7f.js",
+        "entry": true,
+        "dynamic": [
+          "plan-6682ed8c.js",
+          "desk-47f4b013.js",
+          "host-48f2f92e.js",
+          "audit-994df312.js",
+          "street-5dbf19ef.js"
+        ],
+        "bytes": 7954,
+        "gzip": 3105
+      },
+      {
+        "id": "plan",
+        "path": "/module/plan-6682ed8c.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 3167,
+        "gzip": 1661
+      },
+      {
+        "id": "desk",
+        "path": "/module/desk-47f4b013.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 662,
+        "gzip": 419
+      },
+      {
+        "id": "host",
+        "path": "/module/host-48f2f92e.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 2817,
+        "gzip": 1318
+      },
+      {
+        "id": "order",
+        "path": "/module/order-2ec4bd34.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 2808,
+        "gzip": 1343
+      },
+      {
+        "id": "audit",
+        "path": "/module/audit-994df312.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 3061,
+        "gzip": 1380
+      },
+      {
+        "id": "street",
+        "path": "/module/street-5dbf19ef.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 2328,
+        "gzip": 1321
+      }
+    ]
+  }
+}

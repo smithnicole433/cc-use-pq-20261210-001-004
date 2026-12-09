@@ -69,7 +69,7 @@ async function refresh() {
     if (live() && error.name !== 'AbortError') announce(error.message,true);
   };
   const write = async (name,values,resultText,after) => {
-    if (!live() || writing) return;
+    if (!live() || writing) return false;
     writing = true;
     try {
       const receipt = await post(name,values,{mutation:true});
@@ -78,8 +78,10 @@ async function refresh() {
         announce(resultText(receipt.value));
       }
       void refresh();
+      return true;
     } catch (error) {
       report(error);
+      return false;
     } finally {
       writing = false;
     }
@@ -99,7 +101,7 @@ async function refresh() {
     renderCalendar(overview);
     if (!view) return;
     const output = await view.show({
-      catalog,selection,read,write,probe,report,open:setView,
+      catalog,selection,read,write,probe,report,open:setView,calendar:overview,
       book:id => { state={...state,tab:'desk',order:id}; },
     });
     if (!live()) return;

@@ -10,6 +10,7 @@ import { impact } from './gate/impact.js';
 import { lookup } from './gate/orders.js';
 import { search } from './journey/compose.js';
 import { explain } from './journey/reasons.js';
+import { relayBoard,relayCheck } from './journey/relay.js';
 
 const home = fileURLToPath(new URL('.',import.meta.url));
 
@@ -55,12 +56,14 @@ const reads = {
   audit:(state, query) => orderAudit(state,query.get('id')),
   'site-log':(state, query) => siteSummary(state,query.get('site')),
   order:(state, query) => lookup(state,query.get('id')),
+  relay:(state, query) => relayBoard(state,query.get('day')),
 };
 const previews = {
   search:(state, body) => search(state,body),
   inspect:(state, body) => explain(state,body.visit,body.slots),
+  'relay-check':(state, body) => relayCheck(state,body),
 };
-const writes = ['book','cancel','admit','venue'];
+const writes = ['book','cancel','admit','venue','delay','extra','rebook'];
 
 async function api(request,response,url,book) {
   const name = url.pathname.slice('/api/'.length);

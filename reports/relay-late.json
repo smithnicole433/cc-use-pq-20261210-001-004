@@ -1,0 +1,819 @@
+{
+  "mode": "split",
+  "mobile": true,
+  "browser": "141.0.7390.37",
+  "initial": {
+    "scripts": {
+      "count": 1,
+      "body": 8068,
+      "transfer": 8368,
+      "items": [
+        {
+          "path": "/module/shell-8c0ecfc7.js",
+          "query": "",
+          "body": 8068,
+          "transfer": 8368,
+          "start": 77,
+          "end": 203.3999999910593
+        }
+      ]
+    },
+    "service": {
+      "count": 2,
+      "body": 3812,
+      "transfer": 4412,
+      "items": [
+        {
+          "path": "/api/catalog",
+          "query": "",
+          "body": 747,
+          "transfer": 1047,
+          "start": 207.59999999403954,
+          "end": 263.20000000298023
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3065,
+          "transfer": 3365,
+          "start": 267.5,
+          "end": 345.5
+        }
+      ]
+    },
+    "marks": [
+      [
+        "calendar:visible",
+        349.5
+      ]
+    ],
+    "shift": 0.0641851149300978
+  },
+  "ending": {
+    "scripts": {
+      "count": 4,
+      "body": 29211,
+      "transfer": 30411,
+      "items": [
+        {
+          "path": "/module/shell-8c0ecfc7.js",
+          "query": "",
+          "body": 8068,
+          "transfer": 8368,
+          "start": 77,
+          "end": 203.3999999910593
+        },
+        {
+          "path": "/module/host-f68b5c67.js",
+          "query": "",
+          "body": 11216,
+          "transfer": 11516,
+          "start": 471.29999999701977,
+          "end": 613
+        },
+        {
+          "path": "/module/order-eca92fe6.js",
+          "query": "",
+          "body": 8984,
+          "transfer": 9284,
+          "start": 614.2999999970198,
+          "end": 720
+        },
+        {
+          "path": "/module/desk-b6765845.js",
+          "query": "",
+          "body": 943,
+          "transfer": 1243,
+          "start": 4067.2000000029802,
+          "end": 4129.899999991059
+        }
+      ]
+    },
+    "service": {
+      "count": 48,
+      "body": 89431,
+      "transfer": 103231,
+      "items": [
+        {
+          "path": "/api/catalog",
+          "query": "",
+          "body": 747,
+          "transfer": 1047,
+          "start": 207.59999999403954,
+          "end": 263.20000000298023
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3065,
+          "transfer": 3365,
+          "start": 267.5,
+          "end": 345.5
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3065,
+          "transfer": 3365,
+          "start": 471.20000000298023,
+          "end": 561.5999999940395
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2030,
+          "transfer": 2330,
+          "start": 771.2999999970198,
+          "end": 870.7999999970198
+        },
+        {
+          "path": "/api/delay",
+          "query": "",
+          "body": 413,
+          "transfer": 713,
+          "start": 1403.5999999940395,
+          "end": 1471.7999999970198
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3171,
+          "transfer": 3471,
+          "start": 1474.5999999940395,
+          "end": 1546.5
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2184,
+          "transfer": 2484,
+          "start": 1549.2999999970198,
+          "end": 1614
+        },
+        {
+          "path": "/api/extra",
+          "query": "",
+          "body": 1522,
+          "transfer": 1822,
+          "start": 1768.0999999940395,
+          "end": 1847.2000000029802
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3171,
+          "transfer": 3471,
+          "start": 1849.8999999910593,
+          "end": 1920.0999999940395
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2252,
+          "transfer": 2552,
+          "start": 1922.8999999910593,
+          "end": 1988.8999999910593
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3171,
+          "transfer": 3471,
+          "start": 2083,
+          "end": 2162.8999999910593
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2252,
+          "transfer": 2552,
+          "start": 2166.0999999940395,
+          "end": 2229.0999999940395
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=RELAY-A",
+          "body": 1127,
+          "transfer": 1427,
+          "start": 2232.2000000029802,
+          "end": 2289
+        },
+        {
+          "path": "/api/admit",
+          "query": "",
+          "body": 1312,
+          "transfer": 1612,
+          "start": 2416.2000000029802,
+          "end": 2497.7999999970198
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3171,
+          "transfer": 3471,
+          "start": 2500.2000000029802,
+          "end": 2571.5
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2305,
+          "transfer": 2605,
+          "start": 2573.5,
+          "end": 2639.8999999910593
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=RELAY-A",
+          "body": 1316,
+          "transfer": 1616,
+          "start": 2643,
+          "end": 2713.2000000029802
+        },
+        {
+          "path": "/api/admit",
+          "query": "",
+          "body": 1503,
+          "transfer": 1803,
+          "start": 2859.7999999970198,
+          "end": 2946.8999999910593
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3171,
+          "transfer": 3471,
+          "start": 2951.0999999940395,
+          "end": 3029.7000000029802
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2301,
+          "transfer": 2601,
+          "start": 3032.2999999970198,
+          "end": 3096.8999999910593
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=RELAY-A",
+          "body": 1503,
+          "transfer": 1803,
+          "start": 3100,
+          "end": 3171.8999999910593
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3171,
+          "transfer": 3471,
+          "start": 3683.7000000029802,
+          "end": 3753
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2301,
+          "transfer": 2601,
+          "start": 3754.7000000029802,
+          "end": 3822.7000000029802
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=RELAY-B",
+          "body": 1526,
+          "transfer": 1826,
+          "start": 3825.7000000029802,
+          "end": 3898.3999999910593
+        },
+        {
+          "path": "/api/admit",
+          "query": "",
+          "body": 1712,
+          "transfer": 2012,
+          "start": 4018.2000000029802,
+          "end": 4096.70000000298
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 0,
+          "transfer": 0,
+          "start": 4066.7000000029802,
+          "end": 4100.20000000298
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3171,
+          "transfer": 3471,
+          "start": 4099.399999991059,
+          "end": 4170.29999999702
+        },
+        {
+          "path": "/api/orders",
+          "query": "?day=2026-12-15",
+          "body": 521,
+          "transfer": 821,
+          "start": 4173,
+          "end": 4229.899999991059
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3171,
+          "transfer": 3471,
+          "start": 4299.79999999702,
+          "end": 4378.899999991059
+        },
+        {
+          "path": "/api/orders",
+          "query": "?day=2026-12-15",
+          "body": 521,
+          "transfer": 821,
+          "start": 4381.29999999702,
+          "end": 4437.5
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=RELAY-B",
+          "body": 1715,
+          "transfer": 2015,
+          "start": 4440.0999999940395,
+          "end": 4514.399999991059
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2354,
+          "transfer": 2654,
+          "start": 4440.29999999702,
+          "end": 4519.79999999702
+        },
+        {
+          "path": "/api/relay-check",
+          "query": "",
+          "body": 399,
+          "transfer": 699,
+          "start": 4650.70000000298,
+          "end": 4722.0999999940395
+        },
+        {
+          "path": "/api/rebook",
+          "query": "",
+          "body": 1944,
+          "transfer": 2244,
+          "start": 4782.20000000298,
+          "end": 4862.0999999940395
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3170,
+          "transfer": 3470,
+          "start": 4864.20000000298,
+          "end": 4936.79999999702
+        },
+        {
+          "path": "/api/orders",
+          "query": "?day=2026-12-15",
+          "body": 521,
+          "transfer": 821,
+          "start": 4939.5,
+          "end": 4996.79999999702
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=RELAY-B",
+          "body": 1947,
+          "transfer": 2247,
+          "start": 4999.20000000298,
+          "end": 5072.29999999702
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 1899,
+          "transfer": 2199,
+          "start": 4999.399999991059,
+          "end": 5080
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15&site=MUSE",
+          "body": 0,
+          "transfer": 0,
+          "start": 5632.399999991059,
+          "end": 5677.399999991059
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15&site=MUSE",
+          "body": 909,
+          "transfer": 1209,
+          "start": 5664.79999999702,
+          "end": 5720.29999999702
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 1899,
+          "transfer": 2199,
+          "start": 5722.70000000298,
+          "end": 5787.899999991059
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15&site=MUSE",
+          "body": 909,
+          "transfer": 1209,
+          "start": 5882.29999999702,
+          "end": 5946.20000000298
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 1899,
+          "transfer": 2199,
+          "start": 5948.29999999702,
+          "end": 6012.29999999702
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=RELAY-B",
+          "body": 1947,
+          "transfer": 2247,
+          "start": 6015,
+          "end": 6078.70000000298
+        },
+        {
+          "path": "/api/admit",
+          "query": "",
+          "body": 2135,
+          "transfer": 2435,
+          "start": 6215.899999991059,
+          "end": 6296.0999999940395
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15&site=MUSE",
+          "body": 909,
+          "transfer": 1209,
+          "start": 6297.899999991059,
+          "end": 6354.5
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 1895,
+          "transfer": 2195,
+          "start": 6356.5999999940395,
+          "end": 6421.0999999940395
+        },
+        {
+          "path": "/api/order",
+          "query": "?day=2026-12-15&id=RELAY-B",
+          "body": 2134,
+          "transfer": 2434,
+          "start": 6423,
+          "end": 6495.899999991059
+        }
+      ]
+    },
+    "marks": [
+      [
+        "calendar:visible",
+        349.5
+      ],
+      [
+        "calendar:visible",
+        765.7999999970198
+      ],
+      [
+        "host:visible",
+        906.2999999970198
+      ],
+      [
+        "calendar:visible",
+        1548.5
+      ],
+      [
+        "host:visible",
+        1617.5999999940395
+      ],
+      [
+        "calendar:visible",
+        1922.5
+      ],
+      [
+        "host:visible",
+        1991.5999999940395
+      ],
+      [
+        "calendar:visible",
+        2165.7000000029802
+      ],
+      [
+        "host:visible",
+        2291.5999999940395
+      ],
+      [
+        "calendar:visible",
+        2573
+      ],
+      [
+        "host:visible",
+        2715.5999999940395
+      ],
+      [
+        "calendar:visible",
+        3031.5
+      ],
+      [
+        "host:visible",
+        3173.8999999910593
+      ],
+      [
+        "calendar:visible",
+        3754.5999999940395
+      ],
+      [
+        "host:visible",
+        3903.5
+      ],
+      [
+        "calendar:visible",
+        4172.20000000298
+      ],
+      [
+        "desk:visible",
+        4232.5
+      ],
+      [
+        "calendar:visible",
+        4380.399999991059
+      ],
+      [
+        "desk:visible",
+        4522.899999991059
+      ],
+      [
+        "calendar:visible",
+        4938.899999991059
+      ],
+      [
+        "desk:visible",
+        5081.5
+      ],
+      [
+        "calendar:visible",
+        5722
+      ],
+      [
+        "host:visible",
+        5790.399999991059
+      ],
+      [
+        "calendar:visible",
+        5948.0999999940395
+      ],
+      [
+        "host:visible",
+        6080.70000000298
+      ],
+      [
+        "calendar:visible",
+        6356.0999999940395
+      ],
+      [
+        "host:visible",
+        6497.0999999940395
+      ]
+    ],
+    "shift": 0.0641851149300978
+  },
+  "result": {
+    "scenario": "late",
+    "phase": {
+      "count": 5,
+      "body": 10863,
+      "items": [
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3065
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2030
+        },
+        {
+          "path": "/api/delay",
+          "query": "",
+          "body": 413
+        },
+        {
+          "path": "/api/calendar",
+          "query": "?day=2026-12-15",
+          "body": 3171
+        },
+        {
+          "path": "/api/relay",
+          "query": "?day=2026-12-15",
+          "body": 2184
+        }
+      ]
+    },
+    "shiftAtPhase": 0.0641851149300978,
+    "verdicts": {
+      "A": {
+        "verdict": "original",
+        "arrive": 679,
+        "slack": 1,
+        "text": "打开 RELAY-A 办理 青溪学校 · 8 人 · 普通步速 · 已约最晚结束 12:00 复场本站 PAP-15-2（纸窗剪艺坊）课表 10:25–11:05；实际承诺 10:31–11:11 剪纸尚未登记，确认进场后按实际到访登记一次 完成剪纸后从 纸窗剪艺坊 出发，步行 8 分钟，11:19 到达原下一站 MUSE-15-3（巷史小展馆 11:20 开场），余量 1 分钟 可按原约继续：MUSE-15-3 巷史小展馆 11:20–11:50，原预约留位与回执不变 查看并办理这一团"
+      },
+      "B": {
+        "verdict": "adjust",
+        "arrive": 683,
+        "slack": -3,
+        "text": "打开 RELAY-B 办理 白杨学校 · 4 人 · 慢行步速 · 已约最晚结束 13:30 复场本站 PAP-15-2（纸窗剪艺坊）课表 10:25–11:05；实际承诺 10:31–11:11 剪纸尚未登记，确认进场后按实际到访登记一次 完成剪纸后从 纸窗剪艺坊 出发，步行 12 分钟，11:23 到达原下一站 MUSE-15-3（巷史小展馆 11:20 开场），余量 -3 分钟 原下一站按当前承诺赶不上：到达晚 3 分钟。可先完成剪纸；是否换下游场次由领队在团组预约中确认。 替补场次 时段 按当前承诺到达 步行 余量 当前余位 席位状态 MUSE-15-4 12:45–13:15 11:23 到达 12 分钟 82 分钟 22 位 核对候选 · 未占座 额外接待开始 加时说明 确认展馆额外接待 查看并办理这一团"
+      }
+    },
+    "grantText": "展馆已现场确认额外接待 11:55–12:25，原回执 MUSE-15-3 继续有效",
+    "commitmentText": "本次实际确认的承诺：正式改约至 MUSE-15-4；原场次 MUSE-15-3 的接待资格已随改约失效，真正放出的席位已重新可约。",
+    "checkRoute": "替补场次 | 本站离开 | 到达 | 步行 | 开场 | 余量 | 当前余位\nMUSE-15-4 | 11:11 | 11:23 | 12 分钟 | 12:45 | 82 分钟 | 22 位",
+    "seatsBefore": {
+      "m3": {
+        "id": "MUSE-15-3",
+        "booked": 12,
+        "free": 10,
+        "closure": false
+      },
+      "m4": {
+        "id": "MUSE-15-4",
+        "booked": 0,
+        "free": 22,
+        "closure": false
+      }
+    },
+    "seatsAfter": {
+      "m3": {
+        "id": "MUSE-15-3",
+        "booked": 8,
+        "free": 14,
+        "closure": false
+      },
+      "m4": {
+        "id": "MUSE-15-4",
+        "booked": 4,
+        "free": 18,
+        "closure": false
+      }
+    },
+    "normalSearch": {
+      "status": 200,
+      "count": 3,
+      "seesMuse3": true,
+      "firstIds": [
+        "MUSE-15-3",
+        "SHOE-15-3"
+      ]
+    },
+    "uiMuse3Row": [
+      "MUSE-15-3",
+      "11:20–11:50",
+      "8",
+      "14",
+      "开放"
+    ],
+    "auditB": {
+      "types": [
+        "booked",
+        "admitted",
+        "extra",
+        "admitted",
+        "rebooked",
+        "admitted"
+      ],
+      "admittedSlots": [
+        "LAC-15-1",
+        "PAP-15-2",
+        "MUSE-15-4"
+      ]
+    },
+    "auditA": {
+      "types": [
+        "booked",
+        "admitted",
+        "admitted",
+        "admitted"
+      ],
+      "admittedSlots": [
+        "LAC-15-1",
+        "PAP-15-2",
+        "MUSE-15-3"
+      ]
+    }
+  },
+  "execution": [
+    {
+      "path": "/module/shell-8c0ecfc7.js",
+      "functions": 47,
+      "executed": 42
+    },
+    {
+      "path": "/module/host-f68b5c67.js",
+      "functions": 33,
+      "executed": 29
+    },
+    {
+      "path": "/module/order-eca92fe6.js",
+      "functions": 25,
+      "executed": 21
+    },
+    {
+      "path": "/module/desk-b6765845.js",
+      "functions": 5,
+      "executed": 5
+    }
+  ],
+  "metrics": {
+    "LayoutDuration": 0.173582,
+    "ScriptDuration": 0.036752,
+    "TaskDuration": 1.03401,
+    "JSHeapUsedSize": 3517316
+  },
+  "manifest": {
+    "mode": "split",
+    "scripts": [
+      {
+        "id": "shell",
+        "path": "/module/shell-8c0ecfc7.js",
+        "entry": true,
+        "dynamic": [
+          "plan-8f2e7ddb.js",
+          "desk-b6765845.js",
+          "host-f68b5c67.js",
+          "audit-5c545e68.js",
+          "street-9054a019.js"
+        ],
+        "bytes": 8068,
+        "gzip": 3164
+      },
+      {
+        "id": "plan",
+        "path": "/module/plan-8f2e7ddb.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 3167,
+        "gzip": 1660
+      },
+      {
+        "id": "desk",
+        "path": "/module/desk-b6765845.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 943,
+        "gzip": 544
+      },
+      {
+        "id": "host",
+        "path": "/module/host-f68b5c67.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 11216,
+        "gzip": 4172
+      },
+      {
+        "id": "order",
+        "path": "/module/order-eca92fe6.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 8984,
+        "gzip": 3617
+      },
+      {
+        "id": "audit",
+        "path": "/module/audit-5c545e68.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 3061,
+        "gzip": 1379
+      },
+      {
+        "id": "street",
+        "path": "/module/street-9054a019.js",
+        "entry": false,
+        "dynamic": [],
+        "bytes": 2328,
+        "gzip": 1320
+      }
+    ]
+  },
+  "budget": {
+    "limit": 16384,
+    "phaseBody": 10863,
+    "fromReadableBody": 14675
+  }
+}
